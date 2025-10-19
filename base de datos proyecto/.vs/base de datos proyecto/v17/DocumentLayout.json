@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\mdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:mdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\medicamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:medicamentos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\historial de ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:historial de ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\devoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:devoluciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|c:\\users\\dell\\onedrive\\escritorio\\base de datos proyecto\\detalle de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DF8315B-FD76-4EC6-896A-9ED1BD420A99}|base de datos proyecto.csproj|solutionrelative:detalle de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Proveedores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Proveedores.cs",
+              "RelativeDocumentMoniker": "Proveedores.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Proveedores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proveedores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:11.623Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ventas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Ventas.cs",
+              "RelativeDocumentMoniker": "Ventas.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Ventas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ventas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:10.434Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MdI.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\MdI.cs",
+              "RelativeDocumentMoniker": "MdI.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\MdI.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MdI.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:08.984Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "medicamentos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\medicamentos.cs",
+              "RelativeDocumentMoniker": "medicamentos.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\medicamentos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "medicamentos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:07.303Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Historial de ventas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Historial de ventas.cs",
+              "RelativeDocumentMoniker": "Historial de ventas.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Historial de ventas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Historial de ventas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:04.722Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Devoluciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Devoluciones.cs",
+              "RelativeDocumentMoniker": "Devoluciones.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Devoluciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Devoluciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:50:03.153Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detalle de facturas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Detalle de facturas.cs",
+              "RelativeDocumentMoniker": "Detalle de facturas.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\base de datos proyecto\\Detalle de facturas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Detalle de facturas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:49:47.063Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
