@@ -1,0 +1,46 @@
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.exe
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.deps.json
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.runtimeconfig.json
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.pdb
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Detalle_de_facturas.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Devoluciones.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Historial_de_ventas.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.MdI.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.medicamentos.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Proveedores.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Ventas.resources
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.sourcelink.json
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\refint\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.pdb
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\base de datos proyecto\obj\Debug\net8.0-windows\ref\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.exe
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.deps.json
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.runtimeconfig.json
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\bin\Debug\net8.0-windows\base de datos proyecto.pdb
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Detalle_de_facturas.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Devoluciones.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Historial_de_ventas.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.MdI.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.medicamentos.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Proveedores.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base_de_datos_proyecto.Ventas.resources
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.sourcelink.json
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\refint\base de datos proyecto.dll
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.pdb
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\base de datos proyecto.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Escritorio\bdproyect\base de datos proyecto\obj\Debug\net8.0-windows\ref\base de datos proyecto.dll
